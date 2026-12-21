@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Ahmed Mabrouk 👋
 
-<!--
-**a3med-mabrouk/a3med-mabrouk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Computer Science Student.
 
-Here are some ideas to get you started:
+## Currently Learning
+- C#
+- .NET Development
+- Backend Development
+- Object-Oriented Programming (OOP)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Tools
+- C#
+- SQL
+- Git
+- GitHub
+- HTML
+- CSS
+
+## My Projects
+- XO Game
+
+## My Goals
+- Improving my programming skills.
+- Learning new technologies.
+- Building new projects.
+
+## Connect With Me
+- GitHub: [a3med-mabrouk](https://github.com/a3med-mabrouk)
+- LinkedIn: https://www.linkedin.com/in/ahmedmabrouk99
+- Email: a3medmabrouk99@gmail.com
