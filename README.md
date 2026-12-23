@@ -26,6 +26,6 @@ Computer Science Student.
 - Building new projects.
 
 ## Connect With Me
-- GitHub: [a7med-mabrouk](https://github.com/a3med-mabrouk)
+- GitHub: [a7med-mabrouk9](https://github.com/a7med-mabrouk9)
 - LinkedIn: https://www.linkedin.com/in/ahmedmabrouk99
 - Email: a3medmabrouk99@gmail.com
